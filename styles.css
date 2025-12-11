@@ -1,3 +1,18 @@
+:root {
+    --primary-blue: #0d2b64;
+    --light-blue: #4a90e2;
+    --dark-blue: #051b3d;
+    --primary-pink: #e84393;
+    --light-pink: #ff6bb5;
+    --dark-pink: #c91f61;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 .hero {
     background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-blue) 50%, var(--light-blue) 100%);
     min-height: 100vh;
@@ -131,13 +146,6 @@
 .btn-primary:hover {
     transform: translateY(-3px);
     box-shadow: 0 10px 35px rgba(232, 67, 147, 0.5);
-}
-
-.btn-secondary {
-    background: transparent;
-    color: white;
-    border: 2px solid white;
-    box-shadow: 0 6px 25px rgba(255, 255, 255, 0.2);
 }
 
 .btn-secondary {
